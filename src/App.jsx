@@ -82,7 +82,7 @@ export default function App() {
           {/* Badges */}
           <div className="flex gap-3">
             <a
-              href="https://github.com/yourprofile"
+              href="https://github.com/manojadh57/Weather-Forecast.git"
               target="_blank"
               rel="noreferrer"
               className="w-10 h-10 sm:w-12 sm:h-12 bg-black text-white flex items-center justify-center border-4 border-black rounded-full hover:bg-white hover:text-black transition-all"
@@ -93,7 +93,7 @@ export default function App() {
               <Github size={18} />
             </a>
             <a
-              href="https://linkedin.com/in/yourprofile"
+              href="https://www.linkedin.com/in/manojadh57/"
               target="_blank"
               rel="noreferrer"
               className="w-10 h-10 sm:w-12 sm:h-12 bg-[#0A66C2] text-white flex items-center justify-center border-4 border-black rounded-full hover:bg-white hover:text-[#0A66C2] transition-all"
