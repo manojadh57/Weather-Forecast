@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* --- Theme tokens: change these 3 to recolor --- */
+:root{
+  --bg:#fafafa;        /* page background (off‑white) */
+  --ink:#0f0f0f;       /* text/lines */
+  --accent:#f4f633;    /* buttons / highlights */
+}
+
+html,body,#root{height:100%}
+body{
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  background: var(--bg);
+  color: var(--ink);
+}
+
+/* --- Swiss/Brutalist primitives --- */
+.nb-border{ @apply border-2 border-black; }
+.nb-card{ @apply nb-border bg-white; }
+.nb-btn{
+  @apply nb-border px-4 py-2 font-bold transition;
+  background: var(--accent);
+}
+.nb-input{ @apply nb-border px-4 py-2 bg-white w-full; }
+.nb-tag{ @apply nb-border px-2 py-1 bg-white; }
+.container{ @apply max-w-4xl mx-auto px-5; }
+
+/* Layout helpers */
+.stack > * + * { margin-top: 1rem; }        /* vertical rhythm */
+.section   { @apply mt-8; }                 /* big sections */
+.title     { @apply text-3xl md:text-4xl font-extrabold tracking-tight; }
+.subtitle  { @apply text-sm text-neutral-600; }
